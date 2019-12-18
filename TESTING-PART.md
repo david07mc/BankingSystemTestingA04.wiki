@@ -6,7 +6,7 @@ In the Macario´s project we have got a 65% coverage. so we have tried to increa
 
 We also have produced the Jacoco and Surefire Reports. For the test cases, we have made a [spreadsheet](https://docs.google.com/spreadsheets/d/1SrY_BHajHEQqQNutAQX21zT8H7yPdtk0VUOZmk49m48/edit#gid=0) in google with all the tables with all the representative values included.
 
-Here is the coverage before the implementation of the test cases:
+Here is the coverage before the implementation of the test cases (Jacoco report before the operations):
 
 ![image](https://drive.google.com/uc?export=view&id=1589HUG0PF66eO47VQr8w7w_6gFpyHtcv)
 
