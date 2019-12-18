@@ -4,6 +4,6 @@ In this part of the project we are going to define what we done during this porj
 
 In the Macario´s project we have got a 65% coverage. so we have try to increase the level of coverage of those methods that must have not all the equivalent classes. We have choosen some of them but no all. So we determine those methods that doesn´t have much coverage and complete them using different values of each equivalent classes. 
 
-![image](https://drive.google.com/uc?export=view&id=1589HUG0PF6)
+![image](https://drive.google.com/uc?export=view&id=1589HUG0PF66eO47VQr8w7w_6gFpyHtcv/view?usp=sharing)
 
 https://drive.google.com/file/d/1589HUG0PF66eO47VQr8w7w_6gFpyHtcv/view?usp=sharing
