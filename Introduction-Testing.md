@@ -1,0 +1,7 @@
+Welcome to the BankingSystemTestingA04 Introduction Testing!
+
+In this part of the project we are going to define what we done during this porject. This porject consists of banking system which our porpuse is to improve the performance of the different test cases and increase the coverage which represents the level of implementation in our code.
+
+In the Macario´s project we have got a 65% coverage. so we have try to increase the level of coverage of those methods that must have not all the equivalent classes. We have choosen some of them but no all. So we determine those methods that doesn´t have much coverage and complete them using different values of each equivalent classes. 
+
+
