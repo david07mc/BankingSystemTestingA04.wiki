@@ -9,4 +9,7 @@ We also have produced the Jacoco and Surefire Reports. For the test cases, we ha
 Here is the coverage before the implementation of the test cases (Jacoco report before the operations):
 
 ![image](https://drive.google.com/uc?export=view&id=1589HUG0PF66eO47VQr8w7w_6gFpyHtcv)
+
+And here the coverage after that:
+![image](https://drive.google.com/uc?export=view&id=155FUhDzAfFo9pG-B9RzL5tUvfNFkv-Q9)
 ![image](https://drive.google.com/uc?export=view&id=1epsWItDoTCDDtIRr7YK-AMjDnLqLK2lb)
