@@ -12,4 +12,9 @@ Here is the coverage before the implementation of the test cases (Jacoco report 
 
 And here the coverage after that:
 ![image](https://drive.google.com/uc?export=view&id=155FUhDzAfFo9pG-B9RzL5tUvfNFkv-Q9)
+
+Here we can see the Surefire Report:
 ![image](https://drive.google.com/uc?export=view&id=1epsWItDoTCDDtIRr7YK-AMjDnLqLK2lb)
+![image](https://drive.google.com/uc?export=view&id=1b-gFXv1jh3-9lk0B5oebqALT7QLr-Ya6)
+![image](https://drive.google.com/uc?export=view&id=1kzQ3YXHuOOxlgE-eMmL3gQQBStcmXuFA)
+![image](https://drive.google.com/uc?export=view&id=1NKafB312EtbDX1v1kdM5-ehYmouZ7s9U)
